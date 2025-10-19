@@ -1,5 +1,6 @@
-const API_KEY = "d216163a8684558def0ee763e09d015d";
+const API_KEY = import.meta.env.VITE_MOVIE_API_KEY;
 const BASE_URL = "https://api.themoviedb.org/3";
+
 
 export const getPopularMovies = async () => {
     const response = await fetch(`${BASE_URL}/movie/popular?api_key=${API_KEY}`);
